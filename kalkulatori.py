@@ -4,7 +4,7 @@ print("1. mimateba (+)")
 print("2. gamokleba (-)")
 print("3. gamravleba (*)")
 print("4. gayofa (/)")
-choice = input("sheiybanet moqmedebis nomeri (1/2/3.4): ")
+choice = input("sheiybanet moqmedebis nomeri (1/2/3/4): ")
 num1 = float(input("sheiyvanet pirveli ricxvi: "))
 num2 = float(input("sheiyvanet meore ricxvi: "))
 if choice == '1':
